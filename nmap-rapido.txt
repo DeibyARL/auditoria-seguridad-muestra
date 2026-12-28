@@ -1,0 +1,2 @@
+# Nmap 7.98 scan initiated Mon Dec 28 17:16:23 2026 as: nmap -T4 -F -oN nmap-rapido.txt scanme.nmap.org
+# Nmap done at Mon Dec 28 17:16:25 2026 -- 1 IP address (0 hosts up) scanned in 2.03 seconds

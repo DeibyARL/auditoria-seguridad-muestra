@@ -1,0 +1,5 @@
+# Nmap 7.98 scan initiated Mon Dec 28 17:14:35 2026 as: nmap -sV --top-ports 100 -oN nmap-top100.txt scanme.nmap.org
+Warning: Hostname scanme.nmap.org resolves, but not to any IPv4 address. Try scanning with -6
+Failed to resolve "scanme.nmap.org".
+WARNING: No targets were specified, so 0 hosts scanned.
+# Nmap done at Mon Dec 28 17:14:40 2026 -- 0 IP addresses (0 hosts up) scanned in 4.63 seconds
